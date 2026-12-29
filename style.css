@@ -365,7 +365,7 @@ body {
 /* Second section */
 .art-types {
   padding: 65px 8%;
-  background-image: url("images/bg_sec01.jpeg");
+  background-image: url("https://smitmalaviya.github.io/artistrybysmit/bg_sec01.jpeg");
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
@@ -426,7 +426,7 @@ body {
   gap: 55px;
   width: 100%;
   padding: 70px 8%;
-  background-image: url("images/bg_sec01.jpeg");
+  background-image: url("https://smitmalaviya.github.io/artistrybysmit/bg_sec01.jpeg");
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
@@ -1467,7 +1467,7 @@ body {
     inset: -10px;
     z-index: 0;
 
-    background-image: url("images/about_bg.png");
+    background-image: url("https://smitmalaviya.github.io/artistrybysmit/about_bg.png");
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
@@ -1648,7 +1648,7 @@ body {
 
 .gallery-page {
   background-color: #f8f7f4;
-  background-image: url("images/gallery_bg.jpg");
+  background-image: url("https://smitmalaviya.github.io/artistrybysmit/gallery_bg.jpg");
   background-repeat: repeat-y;
   background-position: center top;
   background-size: 100% auto;
@@ -2117,7 +2117,7 @@ body {
 
 /* Background for the entire first section */
 .main-gallery {
-  background-image: url("images/bg_sec01.jpeg");
+  background-image: url("https://smitmalaviya.github.io/artistrybysmit/bg_sec01.jpeg");
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
@@ -3194,7 +3194,7 @@ body {
   position: absolute;
   inset: 0;
 
-  background-image: url("images/gallery_bg.jpg");
+  background-image: url("https://smitmalaviya.github.io/artistrybysmit/gallery_bg.jpg");
   background-repeat: repeat-y;
   background-position: center top;
   background-size: 100% auto;
